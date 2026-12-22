@@ -6,7 +6,7 @@ country: US
 state: PA
 city: Philadelphia
 header:
-  teaser: /assets/contents/2026-12-11-Philadelphia.png
+  teaser: /assets/contents/2026-12-11-Philadelphia.jpg
 toc: true
 toc_sticky: true
 ---
