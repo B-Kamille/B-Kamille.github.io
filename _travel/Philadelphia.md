@@ -7,7 +7,7 @@ state: PA
 city: Philadelphia
 header:
   teaser: /assets/contents/2026-12-11-Philadelphia.jpg
-  overlay_image: /assets/travel/philadelphia.jpg
+  overlay_image: /assets/contents/2026-12-11-Philadelphia.jpg
   overlay_filter: 0.3
 toc: true
 toc_sticky: true
